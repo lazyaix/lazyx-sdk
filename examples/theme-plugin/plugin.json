@@ -1,0 +1,21 @@
+{
+  "id": "com.example.lazyx-theme-starter",
+  "name": "Example Brass Slate Theme",
+  "version": "0.1.0",
+  "tier": "data",
+  "description": "Minimal zero-code data-tier theme plugin template for LazyX.",
+  "capabilities": [],
+  "contributes": {
+    "themes": [
+      {
+        "id": "example_brass_slate",
+        "label": "Example Brass Slate",
+        "scheme": "dark",
+        "tokens": {
+          "--lx-brass": "#E2A23B",
+          "--lx-teal": "#4BB8AA"
+        }
+      }
+    ]
+  }
+}
